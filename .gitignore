@@ -1,0 +1,36 @@
+# Ambiente virtual
+venv/
+
+# Build e distribuição
+build/
+dist/
+*.egg-info/
+
+# Pesos de modelos (geralmente arquivos grandes)
+weights/
+
+# Imagens de cadastro (dados sensíveis/pessoais)
+imagens_cadast*/
+
+# Logs
+logs/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dados locais de cadastro (se for um banco/arquivo local)
+cadastro/
+
+# Variáveis de ambiente
+.env
+.env.*
